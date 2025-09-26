@@ -5,6 +5,9 @@ import LoginPage from './Pages/LoginPage/LoginPage';
 import './index.css';
 import PrivateRoute from './Components/PrivateRoute/PrivateRoute';
 import { HeaderMegaMenu } from './Components/Navbar/HeaderMegaMenu';
+import Profile from './Pages/Profile';
+import UrlShortener from './Pages/urlshortener';
+import Myurls from './Pages/MyUrls';
 
 
 function App() {
@@ -15,6 +18,9 @@ function App() {
             <Route path='/' element={<Home/>}/>
             <Route path='/login' element={<LoginPage/>} />
             <Route element={<PrivateRoute/>}>
+            <Route path='/urlshortener' element={<UrlShortener/>} />
+            <Route path='/profile' element={<Profile/>}/>
+            <Route path='/myurls' element={<Myurls/>}/>
 
             </Route>
         </Routes>

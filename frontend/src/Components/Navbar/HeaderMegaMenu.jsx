@@ -21,6 +21,8 @@ import classes from './HeaderMegaMenu.module.css';
 const navLinks = [
   { to: '/', label: 'Home' },
   { to: '/profile', label: 'Profile' },
+  {to : '/urlshortener', label:'shortener your url'},
+  {to : '/myurls', label:'my urls'},
 ];
 
 export function HeaderMegaMenu() {
